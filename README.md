@@ -24,5 +24,6 @@ The system includes the following tables:
 ## 💡 Tools Used
 - MySQL 
 - SQL Workbench
+- Power BI
 ## 👩‍💻 Author
 **Neha Chaudhari**
